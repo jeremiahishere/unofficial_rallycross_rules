@@ -14,18 +14,28 @@ This document shows how vehicle modifications and requirements progress through 
 
 ## Classification Summary Table
 
-| Category | Stock | Prepared | Truck | UTV | Modified | Constructors |
-|----------|-------|----------|-------|-----|----------|--------------|
-| **Engine** | Brake pads | Controls/shifter/drivetrain | NA only, ≤4,800cc | Prepared + forced induction | Any ICE in bay | ICE required |
-| **Drivetrain** | Clutch/mounts | Brakes/exhaust/intake/diff/cooling | Prepared + CVT/weight | Prepared + motor swap | Fuel/steering/brakes spec | Fuel/brakes/exhaust spec |
-| **Fuel System** | Unleaded/ethanol/diesel | Stock rules | Stock rules | Stock rules | Non-OEM tank not pressurized | Stock rules |
-| **Chassis & Braking** | None | None | None | None | None | None |
-| **Suspension** | One sway bar | Any sway/dampers/springs/tower bars | OEM point mods | OEM swaybar + shock mounts | None | Frame below wheel line |
-| **Wheels and Tires** | DOT, limited wheels | Any tire, any wheels | Enlarged openings, flares | Spacers ≤2", any tire | None | None |
-| **Electrical & Lighting** | ABS/lights/TPMS disable | Stock rules | Stock rules | Stock rules | Stock rules | Stock rules |
-| **Exterior Body** | Exhaust/hitch/hardtop | Roof/steering/wings/fenders | Stock rules | Stock appearance + windows | Body recognizable, windows flex | Track/wheelbase/roof spec |
-| **Interior** | Factory/audio/spare removal | Seats/batteries/panels/manifolds | Rear seats/A/C removal | Self-tech/heavy removal/steering | Compartment/door/insulation spec | Design approval |
-| **Safety** | Protective equipment | None | Drivetrain parts/fuel cells/ballast | Roll cage/doors/roof/helmets/belts | Minor mods/aero/4 wheels/exhaust | Firewalls/switch/seat/5-point |
+| Category | Stock | Prepared | Modified | Constructors |
+|----------|-------|----------|----------|--------------|
+| **Engine** | Brake pads/filters/catch cans | Controls/oil cooling/exhaust/intake/manifolds | Any ICE in bay | ICE required |
+| **Drivetrain** | Clutch/mounts | Shifter kits/clutch/torque converter/diff | Fuel/fluid lines spec | Fuel/brakes/exhaust spec |
+| **Fuel System** | Unleaded/ethanol/diesel | Stock rules | Non-OEM tank not pressurized | Stock rules |
+| **Braking** | None | All components replaceable | Must comply with 3.2.K | All wheels must have brakes |
+| **Steering** | None | Racks removable/replaceable | Mechanical linkage spec | None |
+| **Suspension** | One sway bar/alignment/shocks | Any sway/dampers/springs/tower bars | None | Frame below wheel line |
+| **Wheels and Tires** | DOT, limited wheels | Any tire, any wheels | None | None |
+| **Electrical & Lighting** | ABS/lights/TPMS disable | Auxiliary lights removal | Stock rules | Stock rules |
+| **Exterior Body** | Exhaust/hitch/hardtop | Roof/wings/fenders | Body recognizable, windows flex | Track/wheelbase/roof spec |
+| **Interior** | Factory/audio/spare removal | Seats/batteries/panels | Compartment/door/insulation spec | Design approval |
+| **Safety** | Protective equipment | None | Minor mods/aero/4 wheels/exhaust | Firewalls/switch/seat/5-point |
+
+### Truck and UTV Classifications
+
+**Truck (RT)** and **UTV (US/UM)** are based on Prepared category rules with specific additional allowances:
+
+- **Truck**: Limited to naturally aspirated engines ≤4,800cc, mini/mid-sized rear-wheel drive pickups. Allows wheel opening enlargement, suspension modifications at OEM points, seat/HVAC removal.
+- **UTV**: Purpose-built UTVs only. Allows CVT modifications, motor substitution, wheel spacers, forced-induction (UTV Max). Requires roll cage, doors, roof, helmets, and restraint systems.
+
+If a modification is proposed that appears to exceed Truck or UTV allowances and resembles rules only legal in Modified category, **cross-reference the full rules document** (`vehicle_classifications_rewrite.md`) to verify legality before competition.
 
 ---
 

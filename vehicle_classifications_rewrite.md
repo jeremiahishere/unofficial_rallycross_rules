@@ -23,16 +23,21 @@ All items not specifically allowed must be of manufacturer's specification.
 
 1. Engine
     1. Any brake pads allowed
+    1. Oil catch tanks or separators allowed if PCV system remains functional
+    1. Any air filter in stock location; add-on intake snorkel allowed if attached to factory airbox
 1. Drivetrain
     1. Any clutch disc or pressure plate
     1. Engine/transmission mounts may be replaced with non-metallic versions
 1. Fuel System
-    1. Unleaded, ethanol, or diesel fuel allowed; no alcohol fuels or nitrous
-1. Chassis & Braking
+    1. None
+1. Braking
+    1. None
+1. Steering
     1. None
 1. Suspension
     1. One sway bar may be added, replaced, or removed
     1. Wheel alignment within factory adjustment range
+    1. Shocks/dampers may be replaced with OEM or mass-produced units; rebuilds allowed only to original specifications
 1. Wheels and Tires
     1. DOT-approved tires with TIN label; no competition-only tires
     1. Wheels may be replaced with unmodified OEM or mass-production aftermarket units with restrictions:
@@ -40,7 +45,6 @@ All items not specifically allowed must be of manufacturer's specification.
         1. OEM wheels ≤16" may be +1"/-1" of OEM diameter
         1. Wheel width may be ±1" from OEM
         1. Wheel offset must be within 0.394" (10mm) to 0.630" (16mm) of OEM
-    1. Shocks/dampers may be replaced with OEM or mass-produced units; rebuilds allowed only to original specifications
 1. Electrical & Lighting
     1. ABS/traction control may be disabled electronically
     1. Vehicle lights may be replaced; auxiliary lights may be added
@@ -48,11 +52,9 @@ All items not specifically allowed must be of manufacturer's specification.
 1. Exterior Body
     1. Exhaust systems from catalytic converter back may be replaced (must exit to rear and comply with noise restrictions)
     1. One rear trailer hitch allowed
-    1. Oil catch tanks or separators allowed if PCV system remains functional
     1. OEM hardtop or non-OEM hardtop (with roll bar) allowed
 1. Interior
     1. All vehicles equipped as from manufacturer with factory installed option packages
-    1. Any air filter in stock location; add-on intake snorkel allowed if attached to factory airbox
     1. Dress-up and convenience items allowed if they don't provide performance advantage
     1. Audio system components may be replaced
     1. Spare tires, tools, jacks may be removed
@@ -73,48 +75,48 @@ All items not specifically allowed must be of manufacturer's specification.
 
 ## Preparation Requirements
 
-1. Engine
+1. Safety
     1. All requirements from section 3.2 Safety must be met
 
 ## Preparation Allowances
 
 1. Engine
     1. Electronic engine controls may be modified or piggybacked, not replaced
+    1. Oil cooling radiators may be added/modified/replaced
+    1. Exhaust systems from cylinder head back may be replaced with any material (must exit to rear, comply with noise restrictions, functional catalytic converters required if original equipment)
+    1. Intake system upstream from throttle body may be modified/replaced
+    1. Bolt-on intake manifolds or carburetors (carburetor-equipped cars)
+1. Drivetrain
     1. Short shift kits allowed
     1. Any clutch disc, flywheel, or pressure plate
     1. Any torque converter; valve body may be replaced
-1. Drivetrain
-    1. All brake system components may be replaced; ABS may be bypassed mechanically
-    1. Exhaust systems from cylinder head back may be replaced with any material (must exit to rear, comply with noise restrictions, functional catalytic converters required if original equipment)
-    1. Intake system upstream from throttle body may be modified/replaced
     1. Differential may be substituted with limited-slip or locking unit
     1. Accessory drive pulleys and belts may be replaced
-    1. Oil cooling radiators may be added/modified/replaced
 1. Fuel System
     1. None
-1. Chassis & Braking
-    1. None
+1. Braking
+    1. All brake system components may be replaced
+    1. ABS may be bypassed mechanically
+1. Steering
+    1. Steering racks may be removed or replaced
 1. Suspension
     1. Any sway bars may be used or removed
     1. Any dampers may be used (no adjustment while in motion unless OEM)
     1. Camber kits/compensators allowed
     1. Springs may be replaced but same type and original mounting points
     1. Front and/or rear strut tower bars permitted
+    1. Bushing/motor mounts may be replaced
 1. Wheels and Tires
     1. Any tire allowed
     1. Wheels are unrestricted
 1. Electrical & Lighting
-    1. None
+    1. Auxiliary lights may be removed
 1. Exterior Body
     1. Roof must be present and retain OEM strength
-    1. Steering racks may be removed or replaced
     1. Rear wings and hood scoops/vents allowed if production parts or manufacturer accessories
     1. Fender inside lip may be rolled for tire clearance; outer contour cannot change
-    1. Auxiliary lights may be removed
 1. Interior
     1. Any front seat (fully upholstered); passenger seats may be substituted
-    1. Bushing/motor mounts may be replaced
-    1. Bolt-on intake manifolds or carburetors (carburetor-equipped cars)
     1. Batteries may be substituted with any type and relocated within engine compartment or cargo areas
     1. Interior door panels may be modified or replaced
 1. Safety
@@ -141,12 +143,12 @@ All items not specifically allowed must be of manufacturer's specification.
     1. Fresh air inlet required if engine draws air from cabin
 1. Drivetrain
     1. Permitted fuels: gasoline, ethanol, diesel
-    1. Steering wheel must act on front wheels by mechanical linkage
-    1. Brakes must comply with Section 3.2.K
     1. Fluid lines through passenger compartment must be metal or original OEM construction
 1. Fuel System
     1. Any non-OEM fuel tank/cell must not be pressurized
-1. Chassis & Braking
+1. Braking
+    1. None
+1. Steering
     1. None
 1. Suspension
     1. None
@@ -201,6 +203,10 @@ All items not specifically allowed must be of manufacturer's specification.
     1. None
 1. Fuel System
     1. None
+1. Braking
+    1. None
+1. Steering
+    1. None
 1. Chassis & Braking
     1. None
 1. Suspension
@@ -227,6 +233,10 @@ All items not specifically allowed must be of manufacturer's specification.
 1. Drivetrain
     1. All Prepared Category modifications allowed
 1. Fuel System
+    1. None
+1. Braking
+    1. None
+1. Steering
     1. None
 1. Chassis & Braking
     1. None
@@ -261,10 +271,14 @@ All items not specifically allowed must be of manufacturer's specification.
 ## Preparation Requirements
 
 1. Engine
-    1. All requirements from section 3.2 Safety must be met
+    1. None
 1. Drivetrain
     1. None
 1. Fuel System
+    1. None
+1. Braking
+    1. None
+1. Steering
     1. None
 1. Chassis & Braking
     1. None
@@ -285,6 +299,7 @@ All items not specifically allowed must be of manufacturer's specification.
     1. Recommended to view RallyCross UTV Tech Overview video
     1. Heavy items and cargo must be removed
 1. Safety
+    1. All requirements from section 3.2 Safety must be met
     1. Aftermarket roll cages must meet specifications with front hoop, rear hoop, side hoops, top bars, rear down braces
     1. Top bar minimum 2" above driver's helmet in normal driving position
     1. No structural damage allowed during competition
@@ -305,8 +320,10 @@ All items not specifically allowed must be of manufacturer's specification.
     1. UTV Max only: engine control systems unrestricted, forced-induction allowed, motor substitution allowed, internal motor modifications allowed
 1. Fuel System
     1. None
-1. Chassis & Braking
+1. Braking
     1. None
+1. Steering
+    1. Steering racks may be modified/replaced
 1. Suspension
     1. Alternate shock/damper mounts using OEM points allowed
 1. Wheels and Tires
@@ -319,7 +336,7 @@ All items not specifically allowed must be of manufacturer's specification.
     1. Front windshield, side, rear windows allowed (6mm minimum non-OEM polycarbonate)
     1. UTV Max only: cargo panels removable, aerodynamic devices allowed
 1. Interior
-    1. Steering racks may be modified/replaced
+    1. None
 1. Safety
     1. None
 
@@ -337,7 +354,6 @@ All items not specifically allowed must be of manufacturer's specification.
 ## Preparation Requirements
 
 1. Engine
-    1. All requirements from section 3.2 Safety must be met
     1. Internal combustion engine required (electric/hybrid prohibited)
 1. Drivetrain
     1. Gasoline, ethanol, or diesel fuel only
@@ -345,7 +361,9 @@ All items not specifically allowed must be of manufacturer's specification.
     1. Exhaust must exit outside bodywork, comply with noise ordinances
 1. Fuel System
     1. None
-1. Chassis & Braking
+1. Braking
+    1. None
+1. Steering
     1. None
 1. Suspension
     1. Vehicle frame/monocoque bottom below wheel centerline
@@ -365,6 +383,7 @@ All items not specifically allowed must be of manufacturer's specification.
 1. Interior
     1. Any design outside ruleset requires RXB approval
 1. Safety
+    1. All requirements from section 3.2 Safety must be met
     1. Metal firewalls between engine and driver's compartment required
     1. Master switch required (clearly marked and mounted)
     1. Scattershield required where clutch/flywheel failure could create hazard
